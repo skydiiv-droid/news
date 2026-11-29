@@ -20,8 +20,8 @@ Wherever it says to run a bundled helper through the CLI, run the file in this f
 
 | instruction.md says | run instead |
 |---|---|
-| `npx -y @nomadamas/k-skill@0 exec korean-law-search scripts/<file>.mjs -- <args>` | `node .claude/skills/korean-law-search/scripts/<file>.mjs <args>` |
-| `npx -y @nomadamas/k-skill@0 exec korean-law-search scripts/<file>.js -- <args>` | `node .claude/skills/korean-law-search/scripts/<file>.js <args>` |
+| `npx -y @nomadamas/k-skill@0 exec korean-law-search scripts/<file>.mjs -- <args>` | `NODE_USE_ENV_PROXY=1 node .claude/skills/korean-law-search/scripts/<file>.mjs <args>` |
+| `npx -y @nomadamas/k-skill@0 exec korean-law-search scripts/<file>.js -- <args>` | `NODE_USE_ENV_PROXY=1 node .claude/skills/korean-law-search/scripts/<file>.js <args>` |
 | `npx -y @nomadamas/k-skill@0 exec korean-law-search scripts/<file>.py -- <args>` | `python3 .claude/skills/korean-law-search/scripts/<file>.py <args>` |
 | `npx -y @nomadamas/k-skill@0 read korean-law-search <path>` | read `.claude/skills/korean-law-search/<path>` |
 

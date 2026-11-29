@@ -20,8 +20,8 @@ Wherever it says to run a bundled helper through the CLI, run the file in this f
 
 | instruction.md says | run instead |
 |---|---|
-| `npx -y @nomadamas/k-skill@0 exec emergency-room-beds scripts/<file>.mjs -- <args>` | `node .claude/skills/emergency-room-beds/scripts/<file>.mjs <args>` |
-| `npx -y @nomadamas/k-skill@0 exec emergency-room-beds scripts/<file>.js -- <args>` | `node .claude/skills/emergency-room-beds/scripts/<file>.js <args>` |
+| `npx -y @nomadamas/k-skill@0 exec emergency-room-beds scripts/<file>.mjs -- <args>` | `NODE_USE_ENV_PROXY=1 node .claude/skills/emergency-room-beds/scripts/<file>.mjs <args>` |
+| `npx -y @nomadamas/k-skill@0 exec emergency-room-beds scripts/<file>.js -- <args>` | `NODE_USE_ENV_PROXY=1 node .claude/skills/emergency-room-beds/scripts/<file>.js <args>` |
 | `npx -y @nomadamas/k-skill@0 exec emergency-room-beds scripts/<file>.py -- <args>` | `python3 .claude/skills/emergency-room-beds/scripts/<file>.py <args>` |
 | `npx -y @nomadamas/k-skill@0 read emergency-room-beds <path>` | read `.claude/skills/emergency-room-beds/<path>` |
 
